@@ -7,6 +7,7 @@
 </a>
 
 <p>
+  <a href="https://clrm2911.github.io/"><img src="https://img.shields.io/badge/Portfolio-clrm2911.github.io-0A4FA3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/cesar-roa-lm672"><img src="https://img.shields.io/badge/LinkedIn-cesar--roa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Barranquilla-Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Barranquilla, Colombia" />
   <img src="https://img.shields.io/badge/Open_to-2027_internships-2EA44F?style=for-the-badge" alt="Open to 2027 internships" />
