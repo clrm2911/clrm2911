@@ -59,7 +59,7 @@
 |---|---|---|
 | 🖧 **[Network_Lab](https://github.com/clrm2911/Network_Lab)** | Linux network services lab: Bind9 primary/secondary DNS, DHCP, Apache with HTTPS, MySQL behind an SSH tunnel and a load balancer. CI lints the playbooks and runs integration and failover tests in systemd containers. | Ansible · Vagrant · GitHub Actions · Docker |
 | ⚖️ **[SQL Judge](https://github.com/ZenenContreras/BackendFinal)** | Team backend that grades students' SQL queries. I built the challenges module and a rule-based SQL optimization analyzer wired into the submission worker. | NestJS · Clean Architecture · PostgreSQL · Redis · Docker |
-| 📚 **[NorthSpace](https://github.com/clrm2911/NorthSpace)** | Study platform where students upload sources and get summaries, quizzes and cited chat answers. Degree project with [@Angeramos](https://github.com/Angeramos); I work on the backend. *In progress.* | Next.js · PostgreSQL + pgvector · Prisma |
+| 📚 **[NorthSpace](https://github.com/clrm2911/NorthSpace)** | Study platform where students upload sources and get summaries, quizzes and cited chat answers. | Next.js · PostgreSQL + pgvector · Prisma |
 | ⭐ **[etl-dimensiones](https://github.com/clrm2911/etl-dimensiones)** | Pipelines that load two CSV sources into MySQL and build a star schema (6 dimensions + 1 fact table). | Apache Hop · MySQL · Docker Compose |
 | 🎓 **[unifuturo](https://github.com/clrm2911/unifuturo)** | Admissions app where I fixed access control, session and data integrity bugs behind a test harness that runs against a disposable Oracle schema. | Flask · Oracle · Docker |
 
