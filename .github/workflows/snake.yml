@@ -22,11 +22,15 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      # snk writes dist/ as root, so publish from a copy the runner user owns
       - name: Publish SVGs to the output branch
-        working-directory: dist
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          out="$RUNNER_TEMP/snake-output"
+          mkdir -p "$out"
+          cp dist/*.svg "$out/"
+          cd "$out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
