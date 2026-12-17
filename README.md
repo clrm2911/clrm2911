@@ -1,5 +1,4 @@
-<div align="center">
-https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Systems+Engineering+student+%40+Uninorte;Backend+%C2%B7+Linux+%C2%B7+DevOps;Open+to+2027+internships
+
 # Hi, I'm César Roa 👋
 
 <a href="https://github.com/clrm2911">
