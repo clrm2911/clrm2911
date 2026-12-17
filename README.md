@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-- 🎓 Systems Engineering student at **Universidad del Norte**, graduating in **July 2027**
+- 🎓 Systems Engineering student at **Universidad del Norte**
 - 🎯 Looking for a **2027 internship in DevOps, cloud or backend**
 - 🛠️ I build backends and automate the infrastructure they run on, then write tests that prove it works
 - 🌱 Working toward **AWS Cloud Practitioner** and **Solutions Architect Associate**
