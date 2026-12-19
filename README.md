@@ -60,11 +60,6 @@
 | ⭐ **[etl-dimensiones](https://github.com/clrm2911/etl-dimensiones)** | Pipelines that load two CSV sources into MySQL and build a star schema (6 dimensions + 1 fact table). | Apache Hop · MySQL · Docker Compose |
 | 🎓 **[unifuturo](https://github.com/clrm2911/unifuturo)** | Admissions app where I fixed access control, session and data integrity bugs behind a test harness that runs against a disposable Oracle schema. | Flask · Oracle · Docker |
 
-## 🔭 Building next
-
-- 🔗 **URL shortener from scratch**, as a vehicle for Docker, CI/CD, Terraform, Kubernetes and monitoring with Prometheus and Grafana
-- 🔐 **DevSecOps** for my [gestor-datos-personales](https://github.com/clrm2911/gestor-datos-personales) microservices: security checks in the pipeline
-
 ## 📈 Contributions
 
 <picture>
