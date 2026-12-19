@@ -18,7 +18,7 @@
 ## 🧑‍💻 About me
 
 - 🎓 Systems and Computer Engineering student at **Universidad del Norte**
-- 🎯 Looking for a **2027 backend engineering internship**, with a strong interest in DevOps and cloud
+- 🎯 Looking for a **2027 backend engineering internship**
 - 🛠️ I build REST APIs, relational databases and AI features built on RAG, automate the Linux infrastructure they run on, then write tests that prove it works
 
 ## 🧰 Tech stack
