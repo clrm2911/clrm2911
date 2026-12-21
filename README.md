@@ -63,6 +63,7 @@
 ---
 
 <div align="center">
+  <p><b>More about me ↓</b></p>
   <a href="https://clrm2911.github.io/">
     <img width="220" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
   </a>
