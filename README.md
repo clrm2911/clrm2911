@@ -1,14 +1,4 @@
-<div align="center">
-
-<a href="https://github.com/clrm2911">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Systems+%26+Computer+Engineer;Student+at+Universidad+del+Norte" alt="Systems & Computer Engineer. Student at Universidad del Norte." />
-</a>
-
-</div>
-
----
-
-## 🧰
+## 🧰 Stack
 
 **Languages**
 
@@ -63,5 +53,7 @@
 ---
 
 <div align="center">
-  <img width="100%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
+  <a href="https://clrm2911.github.io/">
+    <img width="220" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
+  </a>
 </div>
