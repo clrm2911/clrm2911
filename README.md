@@ -1,18 +1,6 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:2EA44F&height=200&section=header&text=Sup%20%F0%9F%91%8B&fontColor=ffffff&fontSize=48&fontAlignY=40&animation=fadeIn" alt="Sup 👋" />
-
-<a href="https://github.com/clrm2911">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Systems+%26+Computer+Engineer;Student+at+Universidad+del+Norte" alt="Systems & Computer Engineer. Student at Universidad del Norte." />
-</a>
-
-<p>
-  <a href="https://clrm2911.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/cesar-roa-lm672">LinkedIn</a>
-</p>
-
+  <img width="100%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
 </div>
-
-## 🧰 Stack
 
 **Languages**
 
@@ -63,7 +51,3 @@
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Plotly Dash](https://img.shields.io/badge/Plotly_Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Apache Hop](https://img.shields.io/badge/Apache_Hop-1F77B4?style=flat-square)
-
-<div align="center">
-  <img width="100%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
-</div>
