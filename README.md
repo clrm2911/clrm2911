@@ -7,10 +7,7 @@
 </a>
 
 <p>
-  <a href="https://clrm2911.github.io/"><img src="https://img.shields.io/badge/Portfolio-clrm2911.github.io-0A4FA3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/cesar-roa-lm672"><img src="https://img.shields.io/badge/LinkedIn-cesar--roa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Barranquilla-Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Barranquilla, Colombia" />
-  <img src="https://img.shields.io/badge/Open_to-2027_internships-2EA44F?style=for-the-badge" alt="Open to 2027 internships" />
+  <a href="https://clrm2911.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/cesar-roa-lm672">LinkedIn</a>
 </p>
 
 </div>
@@ -67,9 +64,6 @@
 ![Plotly Dash](https://img.shields.io/badge/Plotly_Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Apache Hop](https://img.shields.io/badge/Apache_Hop-1F77B4?style=flat-square)
 
-## 📈 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clrm2911/clrm2911/output/github-snake-dark.svg" />
-  <img alt="My contribution graph, animated" src="https://raw.githubusercontent.com/clrm2911/clrm2911/output/github-snake.svg" />
-</picture>
+<div align="center">
+  <img width="100%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjNhajVuN210YXMzZ3R3a2xoYm9sMnZwNW82b2lyNHQzOG5wMmx0cSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xTiTnwgQ8Wjs1sUB4k/giphy.gif" alt="" />
+</div>
