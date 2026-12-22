@@ -10,14 +10,14 @@
   <a href="https://clrm2911.github.io/"><img src="https://img.shields.io/badge/Portfolio-clrm2911.github.io-0A4FA3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/cesar-roa-lm672"><img src="https://img.shields.io/badge/LinkedIn-cesar--roa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Barranquilla-Colombia-FCD116?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Barranquilla, Colombia" />
-  <img src="https://img.shields.io/badge/Open_to-2027_internships-2EA44F?style=for-the-badge" alt="Open to 2027 internships" />
+  <img src="https://img.shields.io/badge/Open_to-internships_%26_junior_roles-2EA44F?style=for-the-badge" alt="Open to internships and junior roles" />
 </p>
 
 </div>
 
 ## 🧑‍💻 About me
 
-Systems and Computer Engineering student at **Universidad del Norte**, graduating 2027 and looking for a **2027 internship**.
+Systems and Computer Engineering student at **Universidad del Norte**, graduating July 2027 and open to **internships and junior roles**.
 
 ## 🧰 Tech stack
 
