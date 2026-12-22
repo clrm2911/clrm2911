@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About me
 
-Backend-oriented Systems and Computer Engineering student at **Universidad del Norte**, graduating in July 2027 and looking for a **2027 internship**.
+Systems and Computer Engineering student at **Universidad del Norte**, graduating 2027 and looking for a **2027 internship**.
 
 ## 🧰 Tech stack
 
